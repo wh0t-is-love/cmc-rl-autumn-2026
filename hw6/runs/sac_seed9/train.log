@@ -1,0 +1,65 @@
+/Users/v.a.lapikov/dev/edu/cmc-rl-autumn-2026/.venv/lib/python3.11/site-packages/gymnasium/envs/registration.py:511: DeprecationWarning: [33mWARN: The environment Ant-v4 is out of date. You should consider upgrading to version `v5`.[0m
+  logger.deprecation(
+/Users/v.a.lapikov/dev/edu/cmc-rl-autumn-2026/.venv/lib/python3.11/site-packages/gymnasium/envs/registration.py:511: DeprecationWarning: [33mWARN: The environment Ant-v4 is out of date. You should consider upgrading to version `v5`.[0m
+  logger.deprecation(
+[SAC] step=  10000 eval=  534.27 +/- 128.75 best=  534.27 episodes=41
+[SAC] step=  20000 eval=  843.82 +/-  63.93 best=  843.82 episodes=61
+[SAC] step=  30000 eval=  912.88 +/-  78.10 best=  912.88 episodes=75
+[SAC] step=  40000 eval=  829.02 +/- 199.33 best=  912.88 episodes=88
+[SAC] step=  50000 eval=  834.99 +/-  62.55 best=  912.88 episodes=105
+[SAC] step=  60000 eval=  885.82 +/- 274.36 best=  912.88 episodes=122
+[SAC] step=  70000 eval=  859.58 +/- 186.65 best=  912.88 episodes=136
+[SAC] step=  80000 eval=  677.01 +/- 501.39 best=  912.88 episodes=152
+[SAC] step=  90000 eval=  780.85 +/- 300.90 best=  912.88 episodes=169
+[SAC] step= 100000 eval=  818.07 +/- 363.50 best=  912.88 episodes=190
+[SAC] step= 110000 eval=  971.14 +/- 497.14 best=  971.14 episodes=207
+[SAC] step= 120000 eval=  847.17 +/- 433.04 best=  971.14 episodes=220
+[SAC] step= 130000 eval=  888.41 +/- 516.04 best=  971.14 episodes=235
+[SAC] step= 140000 eval=  904.01 +/- 533.88 best=  971.14 episodes=249
+[SAC] step= 150000 eval= 1750.68 +/- 396.23 best= 1750.68 episodes=265
+[SAC] step= 160000 eval= 1292.43 +/- 647.76 best= 1750.68 episodes=281
+[SAC] step= 170000 eval= 1662.39 +/- 598.92 best= 1750.68 episodes=295
+[SAC] step= 180000 eval= 1184.98 +/- 470.41 best= 1750.68 episodes=312
+[SAC] step= 190000 eval= 1267.46 +/- 689.65 best= 1750.68 episodes=327
+[SAC] step= 200000 eval= 1956.20 +/- 691.64 best= 1956.20 episodes=341
+[SAC] step= 210000 eval= 2078.31 +/- 657.47 best= 2078.31 episodes=354
+[SAC] step= 220000 eval= 1365.40 +/- 830.72 best= 2078.31 episodes=371
+[SAC] step= 230000 eval= 1220.45 +/- 520.06 best= 2078.31 episodes=383
+[SAC] step= 240000 eval= 1662.27 +/- 1004.64 best= 2078.31 episodes=401
+[SAC] step= 250000 eval= 1827.70 +/- 1115.77 best= 2078.31 episodes=417
+[SAC] step= 260000 eval= 1842.88 +/- 807.74 best= 2078.31 episodes=431
+[SAC] step= 270000 eval= 1329.77 +/- 738.56 best= 2078.31 episodes=447
+[SAC] step= 280000 eval= 1253.74 +/- 1067.18 best= 2078.31 episodes=463
+[SAC] step= 290000 eval= 1042.56 +/- 621.20 best= 2078.31 episodes=478
+[SAC] step= 300000 eval= 2311.06 +/- 1221.24 best= 2311.06 episodes=496
+[SAC] step= 310000 eval= 1471.51 +/- 1000.93 best= 2311.06 episodes=513
+[SAC] step= 320000 eval= 2322.14 +/- 964.01 best= 2322.14 episodes=527
+[SAC] step= 330000 eval= 1316.85 +/- 1127.48 best= 2322.14 episodes=539
+[SAC] step= 340000 eval= 1462.88 +/- 1189.94 best= 2322.14 episodes=562
+[SAC] step= 350000 eval= 2745.07 +/- 1263.70 best= 2745.07 episodes=579
+[SAC] step= 360000 eval= 1527.10 +/- 1154.45 best= 2745.07 episodes=593
+[SAC] step= 370000 eval= 1139.60 +/- 1003.59 best= 2745.07 episodes=609
+[SAC] step= 380000 eval= 2400.98 +/- 1286.61 best= 2745.07 episodes=623
+[SAC] step= 390000 eval= 3309.99 +/- 1482.17 best= 3309.99 episodes=640
+[SAC] step= 400000 eval= 2058.76 +/- 1359.97 best= 3309.99 episodes=660
+[SAC] step= 410000 eval= 2976.10 +/- 1276.89 best= 3309.99 episodes=681
+[SAC] step= 420000 eval= 2053.34 +/- 1648.34 best= 3309.99 episodes=698
+[SAC] step= 430000 eval= 3632.68 +/- 1389.02 best= 3632.68 episodes=717
+[SAC] step= 440000 eval= 2601.32 +/- 1649.24 best= 3632.68 episodes=733
+[SAC] step= 450000 eval= 1147.60 +/- 980.81 best= 3632.68 episodes=751
+[SAC] step= 460000 eval= 1411.26 +/- 1423.96 best= 3632.68 episodes=769
+[SAC] step= 470000 eval= 3169.22 +/- 2246.16 best= 3632.68 episodes=785
+[SAC] step= 480000 eval= 3157.23 +/- 2062.08 best= 3632.68 episodes=800
+[SAC] step= 490000 eval= 2913.12 +/- 2213.54 best= 3632.68 episodes=812
+[SAC] step= 500000 eval= 3138.02 +/- 1534.28 best= 3632.68 episodes=826
+[SAC] step= 510000 eval= 3180.67 +/- 2073.14 best= 3632.68 episodes=842
+[SAC] step= 520000 eval= 4573.72 +/- 1479.00 best= 4573.72 episodes=858
+[SAC] step= 530000 eval= 3961.60 +/- 1721.13 best= 4573.72 episodes=872
+[SAC] step= 540000 eval= 3754.25 +/- 2061.82 best= 4573.72 episodes=885
+[SAC] step= 550000 eval= 3352.42 +/- 2191.48 best= 4573.72 episodes=899
+[SAC] step= 560000 eval= 4372.87 +/- 1826.22 best= 4573.72 episodes=917
+[SAC] step= 570000 eval= 5005.63 +/- 1280.82 best= 5005.63 episodes=932
+[SAC] step= 580000 eval= 4871.14 +/- 1445.39 best= 5005.63 episodes=943
+[SAC] step= 590000 eval= 4690.06 +/- 1609.27 best= 5005.63 episodes=954
+[SAC] step= 600000 eval= 5014.95 +/- 1947.78 best= 5014.95 episodes=966
+[SAC] final: 4206.22 +/- 2114.11; elapsed 43.0 min

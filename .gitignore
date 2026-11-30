@@ -1,2 +1,7 @@
 __pycache__
 .DS_Store
+.venv/
+hw6/*.log
+hw6/*.pid
+hw6/logs/
+~/
