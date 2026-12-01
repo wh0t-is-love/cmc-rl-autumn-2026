@@ -4,4 +4,7 @@ __pycache__
 hw6/*.log
 hw6/*.pid
 hw6/logs/
+hw6_my/*.log
+hw6_my/*.pid
+hw6_my/logs/
 ~/
